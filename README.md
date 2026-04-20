@@ -18,3 +18,4 @@ View your app in AI Studio: https://ai.studio/apps/f0573f59-55e6-4fa0-a2c8-01719
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+# plc-self-assessment
