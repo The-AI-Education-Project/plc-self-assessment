@@ -1,0 +1,6 @@
+{
+  "name": "PLC Self-Assessment",
+  "description": "A self-assessment platform for aiEDU PLC members to log activities, trace history, and view aggregate data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
